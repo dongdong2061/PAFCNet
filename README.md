@@ -2,6 +2,12 @@
 
 PAFCNet tracks objects in paired visible and thermal image sequences. The project includes 256 and 384 search configurations and per-token fusion visualization.
 
+## Downloads
+
+[Download the tracking results and model checkpoints from Baidu Netdisk](https://pan.baidu.com/s/1coyXzoY2YCN9Q5D0kQ5INA?pwd=RGBT)
+
+The extraction code is `RGBT`.
+
 ## Usage
 ### Installation
 Create and activate a conda environment:
