@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File with Arguments",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "--script", "bat",
+                "--config", "rgbt",
+                "--save_dir", "./output",
+                "--use_lmdb", "0",
+                "--script_prv", "None",
+                "--config_prv", "baseline",
+                "--distill", "0",
+                "--script_teacher", "None",
+                "--config_teacher", "None",
+                "--use_wandb", "0"
+            ]
+
+        }
+    ]
+}

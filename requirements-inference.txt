@@ -1,0 +1,9 @@
+numpy==1.26.4
+opencv-python==4.11.0.86
+timm==0.5.4
+easydict==1.13
+PyYAML==6.0.2
+jpeg4py==0.1.4
+lmdb==1.5.1
+pycocotools==2.0.7
+pandas>=1.5,<3
