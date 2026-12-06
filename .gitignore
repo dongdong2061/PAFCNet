@@ -18,4 +18,3 @@ __pycache__/
 *.log
 /vis/attn/
 /vis/bbox_fusion_weights_l10_l12/*
-!/vis/bbox_fusion_weights_l10_l12/visualize_bbox_fusion_weights.py
